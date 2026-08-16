@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App — Week 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="page-header">
+    <div class="wrap">
+      <p class="eyebrow">&lt;week 3 — javascript logic + apis /&gt;</p>
+      <h1>Weather App</h1>
+      <p class="lede">Subrat Gouda — search any city for live temperature, humidity, and conditions.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="search-row">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter a city, e.g. Berhampur"
+        autocomplete="off"
+      >
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <p id="statusMsg" class="status-msg"></p>
+
+    <!-- Weather card, hidden until data arrives -->
+    <section id="weatherCard" class="weather-card hidden">
+      <div class="wc-top">
+        <div>
+          <h2 id="cityName">—</h2>
+          <p id="cityCountry" class="muted"></p>
+        </div>
+        <img id="weatherIcon" src="" alt="" width="72" height="72">
+      </div>
+
+      <p id="condition" class="condition">—</p>
+      <p id="temp" class="temp">—°C</p>
+
+      <div class="wc-grid">
+        <div class="wc-stat">
+          <span class="stat-label">Feels like</span>
+          <span id="feelsLike" class="stat-value">—°C</span>
+        </div>
+        <div class="wc-stat">
+          <span class="stat-label">Humidity</span>
+          <span id="humidity" class="stat-value">—%</span>
+        </div>
+        <div class="wc-stat">
+          <span class="stat-label">Wind</span>
+          <span id="wind" class="stat-value">— m/s</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="wrap">
+      <span>&copy; 2026 Subrat Gouda — Week 3 Assignment: Weather App (OpenWeatherMap API)</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
